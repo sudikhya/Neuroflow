@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroFlow — Manage Neurodivergence with Compassion</title>
+  <style>
+    :root {
+      --bg: #0f172a;        /* deep indigo */
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #f5c77a;    /* soft gold */
+      --accent-2: #c084fc;  /* gentle violet */
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #1e293b, transparent), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    header h1 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 0.9rem 1.4rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #020617;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #020617, var(--card));
+      border-radius: 1.25rem;
+      padding: 1.5rem;
+      border: 1px solid #1f2933;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .how {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .how ul {
+      padding-left: 1.2rem;
+    }
+
+    .how li {
+      margin-bottom: 0.6rem;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid #1f2933;
+    }
+
+    footer small {
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NeuroFlow</h1>
+    <p>
+      A gentle, practical space to understand, regulate, and work *with* your neurodivergent mind — not against it.
+    </p>
+    <a href="#start" class="cta">Start with Compassion</a>
+  </header>
+
+  <section id="start">
+    <h2>What We Support</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>ADHD Regulation</h3>
+        <p>Tools for focus cycles, task initiation, and emotional regulation without shame or burnout.</p>
+      </div>
+      <div class="card">
+        <h3>Autistic Wellbeing</h3>
+        <p>Sensory-friendly routines, energy budgeting, and clarity around social & cognitive overload.</p>
+      </div>
+      <div class="card">
+        <h3>Anxiety & Overstimulation</h3>
+        <p>Grounding practices to calm the nervous system and reduce overwhelm.</p>
+      </div>
+      <div class="card">
+        <h3>Work & Life Balance</h3>
+        <p>Design your days around your natural rhythms instead of forcing neurotypical productivity models.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How It Works</h2>
+    <div class="how">
+      <div>
+        <ul>
+          <li>🌱 Understand your unique neuro-patterns</li>
+          <li>🧠 Learn regulation before optimization</li>
+          <li>🕯️ Build routines that feel safe and sustainable</li>
+          <li>✨ Replace self-judgment with self-trust</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Our Philosophy</h3>
+        <p>
+          Neurodivergence is not a defect to fix.
+          <br /><br />
+          It is a different operating system — one that needs clarity, kindness, and conscious design.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who This Is For</h2>
+    <div class="grid">
+      <div class="card"><p>• Adults discovering their neurodivergence later in life</p></div>
+      <div class="card"><p>• Professionals navigating burnout and overwhelm</p></div>
+      <div class="card"><p>• Creatives with intense focus + intense fatigue cycles</p></div>
+      <div class="card"><p>• Anyone tired of forcing themselves to fit</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed with empathy. Built for real nervous systems.</p>
+    <small>© 2026 NeuroFlow</small>
+  </footer>
+
+</body>
+</html>
